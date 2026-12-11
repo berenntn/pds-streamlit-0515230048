@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Raw/temporary archives & full dataset (only data/phishing_sample.csv is committed)
+files.zip
+phiusiil_dataset.zip
+PhiUSIIL_Phishing_URL_Dataset.csv
