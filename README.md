@@ -1,7 +1,7 @@
 # Phishing Website Detection — Streamlit Classification App
 
-**Name Surname:** `<YOUR NAME SURNAME>`  
-**Student Number:** `<YOUR STUDENT NUMBER>`  
+**Name Surname:** Beren Tuna  
+**Student Number:** 0515230048  
 **Course:** Programming for Data Science — Term Project  
 **Live App Link:** `https://<YOUR-APP-NAME>.streamlit.app`
 
